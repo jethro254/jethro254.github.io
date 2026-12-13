@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red TV Remote Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:3rem auto;padding:0 1.25rem;line-height:1.65;color:#1c1c1c}h1{color:#7a1220}a{color:#7a1220}</style>
+</head>
+<body>
+<main>
+<h1>Red TV Remote Privacy Policy</h1>
+<p>Effective December 13, 2026.</p>
+<p>Red TV Remote is a personal, single-user smartwatch remote for one television. It runs on the user's watch and a local home server on the user's home network. It is not offered as a public or commercial service, has no user accounts of its own, and contains no advertisements, analytics, or trackers.</p>
+
+<h2>Google and YouTube data the app accesses</h2>
+<p>With the user's Google sign-in, the local home server uses the YouTube Data API only for the watch's music page:</p>
+<ul>
+<li>Searching YouTube for a song the user names, and receiving matching video identifiers, titles, and channel names.</li>
+<li>Looking up the title and channel of the video currently playing on the television, when needed to label it on the watch.</li>
+<li>Checking the rating the user's YouTube account has given the video currently playing, so the like button can show whether it is liked.</li>
+<li>Liking that video, or removing the like, when the user taps the like button.</li>
+</ul>
+<p>Google's permission for YouTube ratings is worded more broadly than these functions. The app does not use it to upload, edit, or delete videos, comments, or captions, and it does not read the user's subscriptions, playlists, watch history, or channel contents.</p>
+
+<h2>Other information processed</h2>
+<p>The television's YouTube app reports the currently playing video identifier and playback state to the local home server so the watch can display and control it.</p>
+<p>When the user taps the song button, the watch's built-in system speech recognizer turns speech into text. Red TV Remote itself does not record audio; it receives only the resulting text, sends that text to the local home server, and the server sends it to YouTube as a search query. The system speech recognizer is provided by the watch's operating system and is subject to that device's own settings and policies.</p>
+<p>Remote-control commands, such as play, pause, volume, and navigation, travel between the watch and the local home server on the home network and are passed to the television.</p>
+
+<h2>How information is used and stored</h2>
+<p>Information is used only to carry out the control the user pressed and to show the result on the watch.</p>
+<p>The Google sign-in token and the app's client credentials are stored in a restricted file on the user's local home server, and nowhere else by this app. The user's Google password is never seen or stored by the app. Short-lived access tokens are held in the server's memory.</p>
+<p>Now-playing details, playback state, session identifiers, and a brief cache of the current video's rating are held only in the local server's memory. They are not written to a database or history file, and they are gone when the service restarts. Spoken song text is processed to perform the search and show the match; the local service does not save it. The local service has request logging turned off and does not log queries, headers, or tokens.</p>
+<p>A like or unlike the user makes is a change to the user's own YouTube account and remains there until the user changes it.</p>
+
+<h2>Sharing</h2>
+<p>Google and YouTube receive the sign-in, search, metadata, and rating requests needed for the functions above, under Google's own policies. The television receives the playback and remote-control commands. No information is sold, rented, used for advertising, or shared with anyone else.</p>
+<p>This website is plain static pages with no scripts or trackers, hosted on GitHub Pages. GitHub may keep standard server logs for visitors under its own privacy policy.</p>
+
+<h2>Retention, deletion, and revoking access</h2>
+<p>The sign-in token stays on the local home server until the user deletes it or revokes the app's access in the user's Google Account permissions. Either step ends the app's access to Google user data; deleting the token file removes the only stored credential. In-memory details are cleared when the service restarts. Likes can be removed with the like button or directly on YouTube.</p>
+
+<h2>Changes</h2>
+<p>If what the app accesses changes, this page will be updated before the change is used.</p>
+<p><a href="https://jethro254.github.io/red-tv-remote/">Back to Red TV Remote</a></p>
+</main>
+</body>
+</html>
